@@ -598,7 +598,7 @@ public:
     }
 
 protected:
-    typename Singleton<Proxy>::Ref&& m_proxySingleton;
+    typename Singleton<Proxy>::Ref m_proxySingleton;
     Attribute& m_attribute;
     std::optional<typename Attribute::Subscription> m_subscription;
 
